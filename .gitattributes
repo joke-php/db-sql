@@ -23,5 +23,4 @@ composer.lock export-ignore
 .gitignore export-ignore
 .gitattributes export-ignore
 .env export-ignore
-
-
+context7.json export-ignore
